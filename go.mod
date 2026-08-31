@@ -4,7 +4,7 @@ go 1.25
 
 require (
 	github.com/onsi/ginkgo v1.16.5
-	github.com/sirupsen/logrus v1.9.4
+	github.com/sirupsen/logrus v1.10.2
 	go.uber.org/zap v1.28.0
 )
 
